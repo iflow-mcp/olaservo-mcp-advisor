@@ -1,0 +1,9 @@
+[2025-12-31] [START] 开始处理 olaservo-mcp-advisor 项目
+[2025-12-31] [SUCCESS] 项目获取成功：Fork并克隆完成
+[2025-12-31] [SUCCESS] 代码阅读完成：Node.js项目，提供2个prompts和多个resources
+[2025-12-31] [SUCCESS] 配置修改完成：name改为@iflow-mcp/olaservo-mcp-advisor
+[2025-12-31] [SUCCESS] 构建成功：npm run build完成
+[2025-12-31] [INFO] 本地测试说明：该项目没有tools，而是提供prompts和resources功能
+  - Prompts: explain, evaluate_server_compliance
+  - Resources: 多个MCP规范文档资源
+  - Resource Templates: 支持版本化的资源访问

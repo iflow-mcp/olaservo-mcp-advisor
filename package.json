@@ -1,5 +1,5 @@
 {
-  "name": "mcp-advisor",
+  "name": "@iflow-mcp/olaservo-mcp-advisor",
   "version": "0.5.1",
   "description": "MCP Server to assist LLMs and humans on Model Context Protocol (MCP) spec compliance and understanding",
   "main": "dist/index.js",
@@ -9,7 +9,7 @@
     "dist"
   ],
   "bin": {
-    "mcp-advisor": "dist/index.js"
+    "olaservo-mcp-advisor": "dist/index.js"
   },
   "scripts": {
     "build": "tsc",
